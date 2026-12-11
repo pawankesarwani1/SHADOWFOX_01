@@ -194,13 +194,13 @@ a.now:hover{color:var(--accent)}
 .avatar-inner{position:relative;width:100%;height:100%;border-radius:27px;overflow:hidden;background:var(--surface-2)}
 .avatar-fallback{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--font-display);font-size:110px;font-weight:700;letter-spacing:-.04em;
   background:radial-gradient(circle at 30% 20%,rgba(var(--accent-rgb),.25),transparent 60%),radial-gradient(circle at 80% 90%,rgba(var(--accent-2-rgb),.25),transparent 60%),var(--surface-2)}
-.avatar-img{position:relative;width:100%;height:100%;object-fit:cover;object-position:center top}
+.avatar-img{position:relative;width:100%;height:100%;object-fit:cover;object-position:center 55%;transform:scale(1.2);transform-origin:50% 30%}
 .float-badge{position:absolute;display:flex;align-items:center;gap:9px;padding:9px 14px;border-radius:13px;white-space:nowrap;
   background:color-mix(in srgb,var(--surface) 82%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
   border:1px solid var(--border-strong);font-size:13px;font-weight:600;box-shadow:var(--shadow);
   animation:bob 5s ease-in-out infinite;transition:translate .25s ease-out}
 .float-badge img{width:18px;height:18px}
-.fb1{top:9%;left:-17%}
+.fb1{top:3%;left:-17%}
 .fb2{top:47%;right:-19%;animation-delay:-1.6s}
 .fb3{bottom:8%;left:-11%;animation-delay:-3.2s}
 @keyframes bob{50%{transform:translateY(-10px)}}
@@ -482,7 +482,7 @@ footer{border-top:1px solid var(--border);padding:36px 0}
   .hero-lead{font-size:16.5px}
   .hero-cta .btn{flex:1}
   .float-badge{font-size:12px;padding:7px 11px}
-  .fb1{left:-22%}.fb2{right:-26%;top:64%}.fb3{left:-18%;bottom:4%}
+  .fb1{left:-22%;top:-5%}.fb2{right:-26%;top:64%}.fb3{left:-18%;bottom:4%}
   .services,.form-row{grid-template-columns:1fr}
   .stat{padding:18px}
   .stat-num{font-size:36px}
@@ -599,7 +599,7 @@ footer{border-top:1px solid var(--border);padding:36px 0}
         <div class="avatar" id="avatar">
           <div class="avatar-inner">
             <div class="avatar-fallback" aria-hidden="true"><span class="grad-text">PK</span></div>
-            <img class="avatar-img" src="WhatsApp%20Image%202025-07-05%20at%2010.41.36%20PM.jpeg" alt="Portrait of Pawan Kesarwani" width="360" height="450">
+            <img class="avatar-img" src="pawan-profile.jpg" alt="Portrait of Pawan Kesarwani in a black suit" width="1024" height="1535">
           </div>
         </div>
         <div class="float-badge fb1" data-depth="22"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" class="invert-dark" data-mono="N" alt="">Next.js + TypeScript</div>
